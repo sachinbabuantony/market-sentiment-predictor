@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Data files (keep out of repo)
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
